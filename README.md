@@ -459,14 +459,5 @@ Accuracy: 48.00%
 Chunk Size: 900, Overlap: 180
 ```
 
-## 📄 License
-
-Educational project for demonstrating RAG systems using open-source tools.
-
-## 👤 Author
-
-Built as an internship assignment to demonstrate practical implementation of Retrieval-Augmented Generation systems.
-
----
 
 **Made with ❤️ using 100% open-source tools**
