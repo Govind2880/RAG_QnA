@@ -1,0 +1,43 @@
+# Core RAG Framework (Updated versions)
+langchain==0.1.16
+langchain-community==0.0.38
+
+# Local LLM via Ollama
+ollama==0.1.6
+
+# Local Embeddings (Updated for compatibility with GPU support)
+sentence-transformers==2.5.1
+transformers==4.38.0
+
+# PyTorch - GPU support for faster embeddings
+# For CPU-only: torch==2.2.0
+# For GPU with CUDA 11.8: pip install torch==2.2.0 --index-url https://download.pytorch.org/whl/cu118
+# For GPU with CUDA 12.1: pip install torch==2.2.0 --index-url https://download.pytorch.org/whl/cu121
+torch==2.2.0
+tokenizers==0.15.2
+
+# Vector Database
+chromadb==0.4.22
+
+# Document Loaders
+pypdf==3.17.4
+python-docx==1.1.0
+docx2txt==0.8
+unstructured==0.11.8
+markdown==3.5.1
+
+# Evaluation Metrics (Comprehensive)
+rouge-score==0.1.2
+nltk==3.8.1
+ragas==0.1.7
+scikit-learn==1.4.0
+datasets==2.16.1
+
+# API Framework
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.3
+
+# Utilities
+requests==2.31.0
+numpy==1.26.3
